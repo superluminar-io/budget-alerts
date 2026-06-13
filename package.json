@@ -61,7 +61,7 @@
     "aws-cdk-lib": "2.248.0",
     "cdk-stacksets": "^0.0.153",
     "constructs": "^10.6.0",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "loglevel": "^1.9.2",
     "prettier": "^3.8.2",
     "yaml": "^2.8.3"
