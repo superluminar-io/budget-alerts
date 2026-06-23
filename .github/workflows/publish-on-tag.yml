@@ -21,7 +21,7 @@ jobs:
       actions: write # softprops/action-gh-release
     steps:
       - name: Checkout tag
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           ref: 'refs/tags/${{ github.event.inputs.version }}'
