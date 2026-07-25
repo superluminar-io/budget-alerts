@@ -58,7 +58,7 @@
     "@aws-sdk/client-sns": "^3.1028.0",
     "@aws-sdk/client-sqs": "^3.1028.0",
     "@aws-sdk/util-arn-parser": "^3.972.3",
-    "aws-cdk-lib": "2.248.0",
+    "aws-cdk-lib": "2.262.1",
     "cdk-stacksets": "^0.0.153",
     "constructs": "^10.6.0",
     "esbuild": "^0.28.0",
